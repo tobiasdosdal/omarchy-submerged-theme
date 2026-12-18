@@ -9,9 +9,9 @@ A calm, dark aquatic theme for [Omarchy](https://omarchy.org) anchored on deep a
 - **`colors.toml`** — Dark ocean palette with `#154766` selections, `#36c7fc` → `#154766` active window/card borders, translucent ocean-blue inactive borders, cyan icon marks, boot-splash colors, and muted aquatic terminal colors.
 - **`shell.toml`** — Translucent top bar, popups, launcher, menus, notifications, and lock prompt.
 - **`btop.theme`** — Oceanic sonar-style `btop` theme inheriting terminal transparency.
-- **`backgrounds/`** — Three original 4K (`3840×2160`) minimalist wallpapers:
-  - `1-plunge.jpg` — Plunge beneath surface ripples on a `#154766` → `#061a28` radial depth gradient
-  - `2-deep-midnight.jpg` — Late-night midnight abyss edition (`#0b2b40` → `#030c14`) with a giant faded squid lurking below
+- **`backgrounds/`** — Three original 4K (`3840×2160`) minimalist wallpapers plus matching 5.5s login/switch intro animations in `backgrounds/intros/`:
+  - `1-plunge.jpg` (+ `intros/1-plunge.mp4`) — Plunge beneath surface ripples on a `#154766` → `#061a28` radial depth gradient
+  - `2-deep-midnight.jpg` (+ `intros/2-deep-midnight.mp4`) — Late-night midnight abyss edition (`#0b2b40` → `#030c14`) with a giant faded squid emerging below
   - `3-drifting.jpg` — Quiet aftermath drifting weightlessly beneath a delicate ribbon of bubbles
 
 ## Install
