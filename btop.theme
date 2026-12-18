@@ -1,0 +1,96 @@
+# Submerged — Oceanic sonar-inspired btop theme
+
+# Inherit terminal background (including transparency)
+theme[main_bg]=""
+theme_background=false
+
+# Main text color
+theme[main_fg]="#d4ecf7"
+
+# Title color for boxes
+theme[title]="#e4f4fc"
+
+# Highlight color for keyboard shortcuts
+theme[hi_fg]="#36c7fc"
+
+# Background color of selected item in processes box
+theme[selected_bg]="#154766"
+
+# Foreground color of selected item in processes box
+theme[selected_fg]="#f2fbff"
+
+# Color of inactive/disabled text
+theme[inactive_fg]="#386b88"
+
+# Color of text appearing on top of graphs
+theme[graph_text]="#d4ecf7"
+
+# Background color of the percentage meters
+theme[meter_bg]="#0c2b40"
+
+# Misc colors for processes box
+theme[proc_misc]="#78dcff"
+
+# CPU, Memory, Network, Proc box outline colors (cohesive oceanic tones)
+theme[cpu_box]="#4e9fd9"
+theme[mem_box]="#54c2a8"
+theme[net_box]="#386b88"
+theme[proc_box]="#36c7fc"
+
+# Box divider line and small boxes line color
+theme[div_line]="#1b4b69"
+
+# Temperature graph (Seafoam -> Sunlit Sand -> Muted Coral)
+theme[temp_start]="#54c2a8"
+theme[temp_mid]="#d4c385"
+theme[temp_end]="#d97384"
+
+# CPU graph (Deep Ocean -> Cerulean -> Plunge Cyan)
+theme[cpu_start]="#154766"
+theme[cpu_mid]="#4e9fd9"
+theme[cpu_end]="#36c7fc"
+
+# Mem/Disk free meter
+theme[free_start]="#154766"
+theme[free_mid]="#2c6f96"
+theme[free_end]="#4e9fd9"
+
+# Mem/Disk cached meter
+theme[cached_start]="#235c7d"
+theme[cached_mid]="#4e9fd9"
+theme[cached_end]="#7abced"
+
+# Mem/Disk available meter
+theme[available_start]="#386b88"
+theme[available_mid]="#54c2a8"
+theme[available_end]="#78d9c2"
+
+# Mem/Disk used meter (Ocean -> Cyan -> Bright Ice)
+theme[used_start]="#1b5d80"
+theme[used_mid]="#36c7fc"
+theme[used_end]="#78dcff"
+
+# Download graph (Seafoam -> Cyan -> Ice)
+theme[download_start]="#54c2a8"
+theme[download_mid]="#36c7fc"
+theme[download_end]="#78dcff"
+
+# Upload graph (Deep Cerulean -> Blue -> Twilight Indigo)
+theme[upload_start]="#1f6a8f"
+theme[upload_mid]="#4e9fd9"
+theme[upload_end]="#918de0"
+
+# Process box gradient
+theme[process_start]="#2c6f96"
+theme[process_mid]="#4e9fd9"
+theme[process_end]="#36c7fc"
+
+# Graph spectrum shades from abyss to surface light
+theme[gradient_color_0]="#061a28"
+theme[gradient_color_1]="#0c2b40"
+theme[gradient_color_2]="#154766"
+theme[gradient_color_3]="#2c6f96"
+theme[gradient_color_4]="#4e9fd9"
+theme[gradient_color_5]="#36c7fc"
+theme[gradient_color_6]="#78dcff"
+theme[gradient_color_7]="#e4f4fc"
